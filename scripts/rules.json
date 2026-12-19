@@ -9506,6 +9506,20 @@
     ]
   },
   {
+    "id": "Goqsystem",
+    "title": "Goqsystem",
+    "iconKey": "Goqsystem",
+    "suggestion": "- Goqsystem.list 单独使用。",
+    "icon": "",
+    "isCombined": false,
+    "buttons": [
+      {
+        "label": "复制规则集",
+        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/Goqsystem/Goqsystem.list"
+      }
+    ]
+  },
+  {
     "id": "GovCN",
     "title": "GovernmentCN",
     "iconKey": "GovCN",

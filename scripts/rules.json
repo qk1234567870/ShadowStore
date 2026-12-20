@@ -14882,6 +14882,20 @@
     ]
   },
   {
+    "id": "Mrbeast",
+    "title": "Mrbeast",
+    "iconKey": "Mrbeast",
+    "suggestion": "- Mrbeast.list 单独使用。",
+    "icon": "",
+    "isCombined": false,
+    "buttons": [
+      {
+        "label": "复制规则集",
+        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/Mrbeast/Mrbeast.list"
+      }
+    ]
+  },
+  {
     "id": "Msi",
     "title": "Msi",
     "iconKey": "Msi",

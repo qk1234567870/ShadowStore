@@ -326,7 +326,7 @@
     "title": "58",
     "iconKey": "58",
     "suggestion": "- 58.list 单独使用。",
-    "icon": "",
+    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/58.png",
     "isCombined": false,
     "buttons": [
       {
@@ -478,7 +478,7 @@
   {
     "id": "ABC",
     "title": "农业银行",
-    "iconKey": "农业银行",
+    "iconKey": "ABC",
     "suggestion": "- ABC.list 单独使用。",
     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d4/7a/2b/d47a2bc1-d1ef-a447-e18a-1bfe384617e9/AppIcon-1x_U007emarketing-0-6-0-sRGB-85-220-0.png/512x512bb.jpg",
     "isCombined": false,
@@ -2284,7 +2284,7 @@
   {
     "id": "BOC",
     "title": "中国银行",
-    "iconKey": "中国银行",
+    "iconKey": "BOC",
     "suggestion": "- BOC.list 单独使用。",
     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/34/a1/36/34a136e3-8db4-f13d-8e66-befc31a77f4f/AppIcon-0-0-1x_U007emarketing-0-8-0-0-sRGB-85-220.png/512x512bb.jpg",
     "isCombined": false,
@@ -2298,7 +2298,7 @@
   {
     "id": "BOCOM",
     "title": "交通银行",
-    "iconKey": "交通银行",
+    "iconKey": "BOCOM",
     "suggestion": "- BOCOM.list 单独使用。",
     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3a/fa/71/3afa7120-09ee-7e2b-3fec-91be1b70daf9/AppIcon-0-0-1x_U007emarketing-0-8-0-0-sRGB-85-220.png/512x512bb.jpg",
     "isCombined": false,
@@ -2664,7 +2664,7 @@
     "title": "BesTV",
     "iconKey": "BesTV",
     "suggestion": "- BesTV.list 单独使用。",
-    "icon": "",
+    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/bestv.png",
     "isCombined": false,
     "buttons": [
       {
@@ -3168,7 +3168,7 @@
     "title": "Bongacams",
     "iconKey": "Bongacams",
     "suggestion": "- Bongacams.list 单独使用。",
-    "icon": "",
+    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/nga.png",
     "isCombined": false,
     "buttons": [
       {
@@ -3558,7 +3558,7 @@
   {
     "id": "CCB",
     "title": "建设银行",
-    "iconKey": "建设银行",
+    "iconKey": "CCB",
     "suggestion": "- CCB.list 单独使用。",
     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/61/c8/81/61c881ef-07cb-5b09-54a8-ae41e668c2dd/AppIcon-0-0-1x_U007ephone-0-1-0-0-sRGB-85-220.png/512x512bb.jpg",
     "isCombined": false,
@@ -3614,7 +3614,7 @@
   {
     "id": "CGB",
     "title": "广发银行",
-    "iconKey": "广发银行",
+    "iconKey": "CGB",
     "suggestion": "- CGB.list 单独使用。",
     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e5/45/03/e5450317-a7c2-14de-a332-a6d9d2b4a7da/AppIcon-1x_U007emarketing-0-8-0-sRGB-85-220-0.png/512x512bb.jpg",
     "isCombined": false,
@@ -3670,7 +3670,7 @@
   {
     "id": "CMB",
     "title": "招商银行",
-    "iconKey": "招商银行",
+    "iconKey": "CMB",
     "suggestion": "- CMB.list 单独使用。",
     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5b/e3/14/5be314a8-4096-aa01-7128-0adca1e0b2a5/AppIcon26-0-0-1x_U007epad-0-1-0-0-sRGB-85-220.png/512x512bb.jpg",
     "isCombined": false,
@@ -3784,7 +3784,7 @@
     "title": "Cable TV",
     "iconKey": "CableTV",
     "suggestion": "- CableTV.list 单独使用。",
-    "icon": "",
+    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/letv.png",
     "isCombined": false,
     "buttons": [
       {
@@ -5002,7 +5002,7 @@
     "title": "Codeberg 代码托管",
     "iconKey": "Codeberg",
     "suggestion": "- Codeberg.list 单独使用。",
-    "icon": "",
+    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/deb.png",
     "isCombined": false,
     "buttons": [
       {
@@ -7788,7 +7788,7 @@
     "title": "菜鸟丰巢",
     "iconKey": "Fcbox",
     "suggestion": "- Fcbox.list 单独使用。",
-    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/CBox.png",
+    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/fcbox.png",
     "isCombined": false,
     "buttons": [
       {
@@ -9258,7 +9258,7 @@
     "title": "Gofundme",
     "iconKey": "Gofundme",
     "suggestion": "- Gofundme.list 单独使用。",
-    "icon": "",
+    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/gofun.png",
     "isCombined": false,
     "buttons": [
       {
@@ -10866,7 +10866,7 @@
   {
     "id": "ICBC",
     "title": "中国工商银行",
-    "iconKey": "中国工商银行",
+    "iconKey": "ICBC",
     "suggestion": "- ICBC.list 单独使用。",
     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7a/e2/4b/7ae24be9-12ea-9a8f-ece1-b63eeff521a5/AppIcon-0-0-1x_U007ephone-0-1-0-0-sRGB-85-220.png/512x512bb.jpg",
     "isCombined": false,
@@ -10910,7 +10910,7 @@
     "title": "IPTVMainland",
     "iconKey": "IPTVMainland",
     "suggestion": "- IPTVMainland.list 单独使用。",
-    "icon": "",
+    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/Filter/Mainland.png",
     "isCombined": false,
     "buttons": [
       {
@@ -11860,7 +11860,7 @@
   {
     "id": "JingDong",
     "title": "京东",
-    "iconKey": "京东",
+    "iconKey": "JingDong",
     "suggestion": "- JingDong.list 单独使用。",
     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bc/c6/5c/bcc65cbc-489c-4c89-8004-4def1413733c/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg",
     "isCombined": false,
@@ -11876,7 +11876,7 @@
     "title": "Jinshuju",
     "iconKey": "Jinshuju",
     "suggestion": "- Jinshuju.list 单独使用。",
-    "icon": "",
+    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/jin10.png",
     "isCombined": false,
     "buttons": [
       {
@@ -12646,7 +12646,7 @@
     "title": "Kugou",
     "iconKey": "Kugou",
     "suggestion": "- Kugou.list 单独使用。",
-    "icon": "https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/1024px/KuGou.png",
+    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/kugou.png",
     "isCombined": false,
     "buttons": [
       {
@@ -12688,7 +12688,7 @@
     "title": "Kuwo",
     "iconKey": "Kuwo",
     "suggestion": "- Kuwo.list 单独使用。",
-    "icon": "https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/1024px/Kuwo.png",
+    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/kuwo.png",
     "isCombined": false,
     "buttons": [
       {
@@ -13360,7 +13360,7 @@
     "title": "Lkcoffee",
     "iconKey": "Lkcoffee",
     "suggestion": "- Lkcoffee.list 单独使用。",
-    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/Twoandz9/Coffee2.png",
+    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/lkcoffee.png",
     "isCombined": false,
     "buttons": [
       {
@@ -13388,7 +13388,7 @@
     "title": "LocalBitcoins",
     "iconKey": "Localbitcoins",
     "suggestion": "- Localbitcoins.list 单独使用。",
-    "icon": "",
+    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/Filter/Local.png",
     "isCombined": false,
     "buttons": [
       {
@@ -14256,7 +14256,7 @@
     "title": "Mgtvtv",
     "iconKey": "Mgtvtv",
     "suggestion": "- Mgtvtv.list 单独使用。",
-    "icon": "",
+    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/mgtv.png",
     "isCombined": false,
     "buttons": [
       {
@@ -14382,7 +14382,7 @@
     "title": "Mihoyo",
     "iconKey": "Mihoyo",
     "suggestion": "- Mihoyo.list 单独使用。",
-    "icon": "",
+    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/mihoyo.png",
     "isCombined": false,
     "buttons": [
       {
@@ -14396,7 +14396,7 @@
     "title": "MihoyoCn",
     "iconKey": "MihoyoCn",
     "suggestion": "- MihoyoCn.list 单独使用。",
-    "icon": "",
+    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/mihoyo.png",
     "isCombined": false,
     "buttons": [
       {
@@ -14704,7 +14704,7 @@
     "title": "Mojitianqi",
     "iconKey": "Mojitianqi",
     "suggestion": "- Mojitianqi.list 单独使用。",
-    "icon": "",
+    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/moji.png",
     "isCombined": false,
     "buttons": [
       {
@@ -14746,7 +14746,7 @@
     "title": "MoocCn",
     "iconKey": "MoocCn",
     "suggestion": "- MoocCn.list 单独使用。",
-    "icon": "",
+    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/mooc.png",
     "isCombined": false,
     "buttons": [
       {
@@ -15180,7 +15180,7 @@
     "title": "新流云",
     "iconKey": "NGAA",
     "suggestion": "- NGAA.list 单独使用。",
-    "icon": "",
+    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/nga.png",
     "isCombined": false,
     "buttons": [
       {
@@ -16104,7 +16104,7 @@
     "title": "OKX交易所",
     "iconKey": "OKX",
     "suggestion": "- OKX.list 单独使用。",
-    "icon": "https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/1024px/OKX.png",
+    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/okx.png",
     "isCombined": false,
     "buttons": [
       {
@@ -16760,9 +16760,9 @@
   {
     "id": "PSBC",
     "title": "中国邮政储蓄银行",
-    "iconKey": "中国邮政储蓄银行",
+    "iconKey": "PSBC",
     "suggestion": "- PSBC.list 单独使用。",
-    "icon": "https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/1024px/中国邮政.png",
+    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/psbc.png",
     "isCombined": false,
     "buttons": [
       {
@@ -16958,7 +16958,7 @@
     "title": "Pdd",
     "iconKey": "Pdd",
     "suggestion": "- Pdd.list 单独使用。",
-    "icon": "",
+    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/pdd.png",
     "isCombined": false,
     "buttons": [
       {
@@ -17252,7 +17252,7 @@
     "title": "Pixiv",
     "iconKey": "Pixiv",
     "suggestion": "- Pixiv.list 单独使用。",
-    "icon": "https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/1024px/pixiv.png",
+    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/pixiv.png",
     "isCombined": false,
     "buttons": [
       {
@@ -17854,7 +17854,7 @@
     "title": "七牛云",
     "iconKey": "QiNiuYun",
     "suggestion": "- QiNiuYun.list 单独使用。",
-    "icon": "",
+    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/niu.png",
     "isCombined": false,
     "buttons": [
       {
@@ -17938,7 +17938,7 @@
     "title": "Qiniu",
     "iconKey": "Qiniu",
     "suggestion": "- Qiniu.list 单独使用。",
-    "icon": "",
+    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/niu.png",
     "isCombined": false,
     "buttons": [
       {
@@ -19520,7 +19520,7 @@
     "title": "Shuqi",
     "iconKey": "Shuqi",
     "suggestion": "- Shuqi.list 单独使用。",
-    "icon": "",
+    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/shuqi.png",
     "isCombined": false,
     "buttons": [
       {
@@ -20584,7 +20584,7 @@
     "title": "Stripe 支付服务",
     "iconKey": "Stripe",
     "suggestion": "- Stripe.list 单独使用。",
-    "icon": "",
+    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/trip.png",
     "isCombined": false,
     "buttons": [
       {
@@ -20682,7 +20682,7 @@
     "title": "Supercell",
     "iconKey": "Supercell",
     "suggestion": "- Supercell.list 单独使用。",
-    "icon": "",
+    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/super.png",
     "isCombined": false,
     "buttons": [
       {
@@ -20696,7 +20696,7 @@
     "title": "Supersonic",
     "iconKey": "Supersonic",
     "suggestion": "- Supersonic.list 单独使用。",
-    "icon": "",
+    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/super.png",
     "isCombined": false,
     "buttons": [
       {
@@ -21926,9 +21926,9 @@
   {
     "id": "Tmdb",
     "title": "TMDB 影视数据库",
-    "iconKey": "TMDB 影视数据库",
+    "iconKey": "Tmdb",
     "suggestion": "- Tmdb.list 单独使用。",
-    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Netflix_01.png",
+    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/mdb.png",
     "isCombined": false,
     "buttons": [
       {
@@ -22432,7 +22432,7 @@
     "title": "有妖气",
     "iconKey": "U17",
     "suggestion": "- U17.list 单独使用。",
-    "icon": "",
+    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/u51.png",
     "isCombined": false,
     "buttons": [
       {
@@ -23300,7 +23300,7 @@
     "title": "Vpngate",
     "iconKey": "Vpngate",
     "suggestion": "- Vpngate.list 单独使用。",
-    "icon": "",
+    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/nga.png",
     "isCombined": false,
     "buttons": [
       {
@@ -23426,7 +23426,7 @@
     "title": "Walmart",
     "iconKey": "Walmart",
     "suggestion": "- Walmart.list 单独使用。",
-    "icon": "https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/1024px/Walmart.png",
+    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/walmart.png",
     "isCombined": false,
     "buttons": [
       {
@@ -23496,7 +23496,7 @@
     "title": "网心科技",
     "iconKey": "WangXinKeJi",
     "suggestion": "- WangXinKeJi.list 单独使用。",
-    "icon": "",
+    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/inke.png",
     "isCombined": false,
     "buttons": [
       {
@@ -25442,7 +25442,7 @@
     "title": "Zynga社交游戏",
     "iconKey": "Zynga",
     "suggestion": "- Zynga.list 单独使用。",
-    "icon": "",
+    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/nga.png",
     "isCombined": false,
     "buttons": [
       {
@@ -25580,7 +25580,7 @@
   {
     "id": "ifanr",
     "title": "爱范儿",
-    "iconKey": "爱范儿",
+    "iconKey": "ifanr",
     "suggestion": "- ifanr.list 单独使用。",
     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/23/2a/78/232a78b9-b9fc-daf8-ee9d-94b4ffbc1934/AppIcon-0-0-1x_U007emarketing-0-5-0-0-85-220.png/512x512bb.jpg",
     "isCombined": false,

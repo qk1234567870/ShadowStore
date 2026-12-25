@@ -610,14 +610,14 @@
     "name": "🆂🅿🅾🆃🅸🅵🆈 声破天解锁",
     "rawURL": "https://raw.githubusercontent.com/LOWERTOP/Shadowrocket-First/main/Spotify.sgmodule",
     "category": "module",
-    "description": "会员配置、首页与播放页去广告，集成歌词补全，默认启用双语翻译。支持编辑参数，可以调整歌词部分选项，增加百度翻译开放平台服务以增强翻译成功率。模块的生效需要开启HTTP/2解密。脚本来源：Reukix",
+    "description": "会员配置、首页与播放页去广告，集成歌词补全，默认启用双语翻译。支持编辑参数，可以调整歌词部分选项，增加百度翻译开放平台服务以增强翻译成功率。模块的生效需要开启HTTP/2解密。脚本来源：Reukix。Based on @Reukix v2026.12.24.1",
     "author": {
       "name": "LOWERTOP",
       "url": "https://github.com/LOWERTOP",
       "username": "LOWERTOP"
     },
     "authorAvatar": "https://github.com/LOWERTOP.png?size=64",
-    "icon": "https://raw.githubusercontent.com/LOWERTOP/ShadowRule/refs/heads/master/icon/color/spotify.png",
+    "icon": "https://raw.githubusercontent.com/LOWERTOP/ShadowRule/master/icon/color/spotify.png",
     "sourceName": "Shadowrocket-First",
     "sourceURL": "https://github.com/LOWERTOP/Shadowrocket-First",
     "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2FLOWERTOP%2FShadowrocket-First%2Fmain%2FSpotify.sgmodule",
@@ -626,7 +626,7 @@
     "fromFMZ": false,
     "fromZirawell": false,
     "readmeIndex": 26,
-    "_searchKeywords": "🆂🅿🅾🆃🅸🅵🆈 声破天解锁 会员配置、首页与播放页去广告，集成歌词补全，默认启用双语翻译。支持编辑参数，可以调整歌词部分选项，增加百度翻译开放平台服务以增强翻译成功率。模块的生效需要开启http/2解密。脚本来源：reukix lowertop shadowrocket-first"
+    "_searchKeywords": "🆂🅿🅾🆃🅸🅵🆈 声破天解锁 会员配置、首页与播放页去广告，集成歌词补全，默认启用双语翻译。支持编辑参数，可以调整歌词部分选项，增加百度翻译开放平台服务以增强翻译成功率。模块的生效需要开启http/2解密。脚本来源：reukix。based on @reukix v2026.12.24.1 lowertop shadowrocket-first"
   },
   {
     "name": "Spotify Premium",
